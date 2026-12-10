@@ -12,6 +12,7 @@ It demonstrates how **one single AlloyDB Express database** eliminates retail's 
 > - **Video File in Repo:** [`demo_video/trendcart_4min_demo.mp4`](demo_video/trendcart_4min_demo.mp4)
 > - **Direct Release Download / Stream:** [Download `trendcart_4min_demo.mp4` (v1.0.0 Release)](https://github.com/saurabh8774/trendcart-alloydb-express/releases/download/v1.0.0/trendcart_4min_demo.mp4)
 > - **Subtitles & Transcript:** [`trendcart_4min_demo.srt`](demo_video/trendcart_4min_demo.srt) · [`trendcart_4min_demo_transcript.txt`](demo_video/trendcart_4min_demo_transcript.txt)
+> - **Pitch Deck (5-Slide PDF):** [`docs/TrendCart_AlloyDB_Express_Pitch_Deck.pdf`](docs/TrendCart_AlloyDB_Express_Pitch_Deck.pdf) · [Direct Release Download](https://github.com/saurabh8774/trendcart-alloydb-express/releases/download/v1.0.0/TrendCart_AlloyDB_Express_Pitch_Deck.pdf)
 > - **Engineering Field Notes:** [`FRICTION_LOG.md`](FRICTION_LOG.md)
 
 | Timestamp | Chapter | Highlighted Capabilities |
@@ -286,7 +287,9 @@ trendcart-alloydb-express/
 │   ├── trendcart_4min_demo.srt          # Sidecar subtitles
 │   ├── trendcart_4min_demo_transcript.txt
 │   └── watch.html                       # Browser player with chapter jump markers
-├── docs/screenshots/         # Verified UI screenshots across all 5 tabs, Copilot & Upgrade Modal
+├── docs/
+│   ├── TrendCart_AlloyDB_Express_Pitch_Deck.pdf  # 5-slide hackathon pitch deck (problem, architecture, benchmarks, impact)
+│   └── screenshots/          # Verified UI screenshots across all 5 tabs, Copilot & Upgrade Modal
 ├── Dockerfile                # Multi-stage Node 22 + Python 3.12 container for Zero-VPC Cloud Run
 ├── FRICTION_LOG.md           # 5 verified AlloyDB Express PG 18 engineering findings & workarounds
 ├── .env.example              # Template configuration file
