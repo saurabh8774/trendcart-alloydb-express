@@ -1,0 +1,39 @@
+TrendCart on AlloyDB Express — Narrated Demo Transcript (v3)
+Voice: Vertex AI Gemini 3.8 Flash TTS (Charon) + Ducked Lyria 2 Instrumental Bed + Tactile UI SFX
+====================================================================================
+
+[00:00] The Business Problem
+Modern e-commerce teams lose millions to a three-way data silo: historical orders in cloud storage, live inventory and reviews in operational databases, and AI in disconnected pipelines.
+
+[00:13] TrendCart on AlloyDB Express
+TrendCart eliminates all three silos on one AlloyDB Express PostgreSQL 18 cluster—spanning one million Iceberg lakehouse orders worth $168 million, live checkouts, and nine native AI SQL functions.
+
+[00:29] 1. AI Search Studio — 3-Way Showdown
+First, AI Search. Shoppers mix intent, exact SKU codes, and budgets—like a carry-on backpack with a 16-inch laptop sleeve, TSA-40L, under $150. BM25 locks onto the SKU code while ScaNN captures meaning; fusing both with SQL stock and price filters returns the exact gear in milliseconds.
+
+[00:52] 1. AI Search Studio — Personalized ai.rank()
+Switching to Hybrid plus ai.rank() joins this shopper's 18-month Iceberg spend history so Gemini personalizes rankings right inside SQL. The live SQL inspector proves vector distance, BM25, and ai.rank() running in one engine.
+
+[01:09] 2. AI Functions & PG 18 Smart Batching Race
+Second, in-SQL AI Functions with PostgreSQL 18 Smart Batching. Using ai.if(), we curate a TSA carry-on collection from plain English. Our live ON-versus-OFF race confirms Custom Scan AIFunctionApply batches Gemini calls in SQL instead of slow row-by-row round trips.
+
+[01:32] 2. Review Intelligence & ai.agg_summarize()
+For TRL-GTX-400's 23% return spike, five parallel AI functions pinpoint a tight toe box and draft a sizing banner. Below that, native aggregate ai.agg_summarize() with GROUP BY category synthesizes executive briefings across all 213 live reviews in pure SQL.
+
+[01:54] 3. 1M-Row Direct Apache Iceberg & Columnar Engine
+Third, Direct Apache Iceberg Access at scale. One million Parquet rows worth $168 million stay in Cloud Storage—consuming zero megabytes of Express local disk and just 22 megabytes in the Columnar Engine cache, delivering a huge live speedup over direct cloud scans.
+
+[02:15] 3. Zero-ETL Demand Forecast & Viral Spike
+We union that million-row Iceberg archive with today's live checkouts for real-time demand forecasting. Watch a simulated viral spike on BAG-TSA-40L immediately reshape the 14-day curve and pull in the exact stockout date—zero ETL lag.
+
+[02:33] 4. Best Combo — Autonomous War Room
+Fourth, the Best Combo in our Autonomous War Room. One click detects TRL-GTX-400's risk in Iceberg, diagnoses live reviews, recommends in-stock wide-toe TRL-WIDE-410 via Hybrid Search and ai.rank(), and publishes the mitigation playbook straight back to Postgres.
+
+[02:54] 4. Best Combo — Streaming Gemini Copilot
+For ad-hoc exploration, our streaming Gemini Copilot calls the exact same Iceberg, review intelligence, and Hybrid Search SQL tools live—complete with verifiable SQL step traces.
+
+[03:07] 5. Express Ops, Friction Log & 1-Click Upgrade
+Our Express Ops console tracks live storage—just 2.1 megabytes on disk—models auto-pause scale-to-zero savings at $0 per hour idle, documents five real Postgres 18 engineering findings, and previews a one-click in-place upgrade to Production HA with live preflight checks.
+
+[03:27] Scale-to-Zero Express to Production AlloyDB
+Deployed live on Cloud Run over AlloyDB's zero-VPC Data API, TrendCart scales seamlessly from Express to 288 vCPUs, 128 terabytes, and a 99.99% high-availability SLA—zero migration. One database. Zero ETL silos.

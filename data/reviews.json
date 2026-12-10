@@ -1,0 +1,1706 @@
+[
+  {
+    "review_id": 1,
+    "product_id": 1,
+    "shopper_id": 5,
+    "rating": 4,
+    "review_text": "Incredible arch support for my flat feet and totally waterproof through creek crossings, BUT order half a size up! My usual 10 felt cramped in the toe box on descents.",
+    "created_at": "2026-11-24T18:00:00"
+  },
+  {
+    "review_id": 2,
+    "product_id": 1,
+    "shopper_id": 6,
+    "rating": 3,
+    "review_text": "Great grip on wet mud and Gore-Tex keeps socks bone dry. Docked two stars because it definitely runs 0.5 size small\u2014pinched my pinky toe after mile 4. Returned for a 10.5.",
+    "created_at": "2026-11-15T08:00:00"
+  },
+  {
+    "review_id": 3,
+    "product_id": 1,
+    "shopper_id": 7,
+    "rating": 2,
+    "review_text": "Sizing is way off on the TRL-GTX-400! Narrow forefoot bruised my big toenail on a 10K trail run. Loved the stability cushion though, swapping to the Wide-Toe 410 model.",
+    "created_at": "2026-11-30T10:00:00"
+  },
+  {
+    "review_id": 4,
+    "product_id": 1,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "Best stability trail shoe I have owned for overpronation, just be warned it runs small. Once I exchanged for a half size larger it felt like a dream.",
+    "created_at": "2026-11-16T12:00:00"
+  },
+  {
+    "review_id": 5,
+    "product_id": 1,
+    "shopper_id": 9,
+    "rating": 3,
+    "review_text": "Waterproofing is 10/10 in Pacific Northwest rain, however the toe box runs tight and half a size short. Definitely size up.",
+    "created_at": "2026-11-26T14:00:00"
+  },
+  {
+    "review_id": 6,
+    "product_id": 1,
+    "shopper_id": 10,
+    "rating": 5,
+    "review_text": "Read reviews and sized up by half a size\u2014perfect fit! Rock plate saved my feet on jagged granite trails.",
+    "created_at": "2026-11-23T08:00:00"
+  },
+  {
+    "review_id": 7,
+    "product_id": 1,
+    "shopper_id": 11,
+    "rating": 2,
+    "review_text": "Had to return immediately\u2014labeled US 9 fits like an 8.5. Disappointing quality control on sizing even though materials feel premium.",
+    "created_at": "2026-12-02T01:00:00"
+  },
+  {
+    "review_id": 8,
+    "product_id": 1,
+    "shopper_id": 12,
+    "rating": 4,
+    "review_text": "Superb wet-rock Vibram traction and medial arch support, just runs narrow and half a size small.",
+    "created_at": "2026-11-27T06:00:00"
+  },
+  {
+    "review_id": 9,
+    "product_id": 2,
+    "shopper_id": 1,
+    "rating": 5,
+    "review_text": "Finally a waterproof GTX-400 stability trail shoe that fits TRUE TO SIZE! The wide toe box eliminated every blister I got from the AeroTrail.",
+    "created_at": "2026-12-01T08:00:00"
+  },
+  {
+    "review_id": 10,
+    "product_id": 2,
+    "shopper_id": 13,
+    "rating": 5,
+    "review_text": "Switched from TRL-GTX-400 to this Wide-Toe 410 and it is night and day. Exact same grip and flat-foot arch support with zero toe pinching.",
+    "created_at": "2026-12-07T18:00:00"
+  },
+  {
+    "review_id": 11,
+    "product_id": 2,
+    "shopper_id": 14,
+    "rating": 5,
+    "review_text": "Ran a muddy 30K in pouring rain\u2014feet stayed dry and comfortable the whole way. Fit is spot-on true to size.",
+    "created_at": "2026-12-02T03:00:00"
+  },
+  {
+    "review_id": 12,
+    "product_id": 2,
+    "shopper_id": 15,
+    "rating": 4,
+    "review_text": "Slightly heavier by 6 grams than AeroTrail, totally worth it for the roomy forefoot and rock-solid stability.",
+    "created_at": "2026-11-28T07:00:00"
+  },
+  {
+    "review_id": 13,
+    "product_id": 3,
+    "shopper_id": 2,
+    "rating": 5,
+    "review_text": "Took the TSA-40L on a 10-day Tokyo & Singapore trip with zero checked bags. My 16-inch MacBook Pro glides right through airport security in the lay-flat sleeve!",
+    "created_at": "2026-12-06T07:00:00"
+  },
+  {
+    "review_id": 14,
+    "product_id": 3,
+    "shopper_id": 16,
+    "rating": 5,
+    "review_text": "Best carry-on backpack on the market under $150. Clamshell opening packs like a suitcase and fits Delta and United overhead bins effortlessly.",
+    "created_at": "2026-11-26T19:00:00"
+  },
+  {
+    "review_id": 15,
+    "product_id": 3,
+    "shopper_id": 17,
+    "rating": 5,
+    "review_text": "Saw this go viral on TikTok and honestly it lives up to the hype. AquaGuard zippers survived a monsoon dash to the terminal.",
+    "created_at": "2026-11-22T03:00:00"
+  },
+  {
+    "review_id": 16,
+    "product_id": 3,
+    "shopper_id": 18,
+    "rating": 4,
+    "review_text": "Phenomenal organization and super comfortable harness for 12kg loads. Only minor gripe: external water bottle pocket is tight when the main bay is stuffed full.",
+    "created_at": "2026-11-16T22:00:00"
+  },
+  {
+    "review_id": 17,
+    "product_id": 3,
+    "shopper_id": 19,
+    "rating": 5,
+    "review_text": "Hidden passport pocket and padded 16-inch laptop compartment make weekly flights painless. Ordering a second one for my partner before it sells out!",
+    "created_at": "2026-11-28T15:00:00"
+  },
+  {
+    "review_id": 18,
+    "product_id": 4,
+    "shopper_id": 20,
+    "rating": 5,
+    "review_text": "Fits right under the airplane seat in front of me AND holds my 16-inch laptop safely. Recycled CORDURA fabric looks sleek in client meetings.",
+    "created_at": "2026-12-05T07:00:00"
+  },
+  {
+    "review_id": 19,
+    "product_id": 4,
+    "shopper_id": 21,
+    "rating": 5,
+    "review_text": "Grabbed the TSA-38L when the 40L was low stock and actually prefer the slimmer profile. Crush-proof sunglasses pocket is genius.",
+    "created_at": "2026-12-02T21:00:00"
+  },
+  {
+    "review_id": 20,
+    "product_id": 4,
+    "shopper_id": 22,
+    "rating": 4,
+    "review_text": "Super durable carry-on pack with smooth zippers. True carry-on compliance even on strict European budget airlines.",
+    "created_at": "2026-11-30T14:00:00"
+  },
+  {
+    "review_id": 21,
+    "product_id": 5,
+    "shopper_id": 3,
+    "rating": 5,
+    "review_text": "Wore this to an outdoor beach wedding in Bali\u2014stayed cool and crisp even at 90% humidity. Organic linen drape looks effortlessly tailored.",
+    "created_at": "2026-12-04T20:00:00"
+  },
+  {
+    "review_id": 22,
+    "product_id": 5,
+    "shopper_id": 23,
+    "rating": 5,
+    "review_text": "Soft right out of the box with zero scratchiness. True to size and packs neatly for tropical vacations.",
+    "created_at": "2026-11-25T04:00:00"
+  },
+  {
+    "review_id": 23,
+    "product_id": 5,
+    "shopper_id": 24,
+    "rating": 4,
+    "review_text": "Gorgeous breathable summer shirt. Wrinkles slightly as real flax linen does, steams out in 30 seconds.",
+    "created_at": "2026-11-15T05:00:00"
+  },
+  {
+    "review_id": 24,
+    "product_id": 6,
+    "shopper_id": 4,
+    "rating": 2,
+    "review_text": "Pulled gorgeous syrupy shots for the first 10 days, then the silicone piston gasket started leaking hot water around the chamber at 9 bar!",
+    "created_at": "2026-11-24T20:00:00"
+  },
+  {
+    "review_id": 25,
+    "product_id": 6,
+    "shopper_id": 15,
+    "rating": 1,
+    "review_text": "Dangerous hot-water spray from the brew cylinder! The silicone gasket deformed after two weeks of daily use. Returning for a refund.",
+    "created_at": "2026-11-22T12:00:00"
+  },
+  {
+    "review_id": 26,
+    "product_id": 6,
+    "shopper_id": 16,
+    "rating": 2,
+    "review_text": "Beautiful minimalist matte black design, but the O-ring gasket loses seal above 8 bar and drips onto the counter. Needs a redesigned Viton seal.",
+    "created_at": "2026-11-25T21:00:00"
+  },
+  {
+    "review_id": 27,
+    "product_id": 6,
+    "shopper_id": 17,
+    "rating": 3,
+    "review_text": "Tastes like cafe-grade espresso when it seals, unfortunately my unit started leaking from the silicone piston gasket on week three.",
+    "created_at": "2026-12-02T07:00:00"
+  },
+  {
+    "review_id": 28,
+    "product_id": 6,
+    "shopper_id": 18,
+    "rating": 5,
+    "review_text": "Love the ritual and thick crema\u2014no leaks on mine yet, though I keep pressure around 8 bar just in case.",
+    "created_at": "2026-12-06T17:00:00"
+  },
+  {
+    "review_id": 29,
+    "product_id": 6,
+    "shopper_id": 19,
+    "rating": 2,
+    "review_text": "Returned after 12 days\u2014silicone gasket tore when cleaning. CremaLab really needs to fix this part.",
+    "created_at": "2026-11-25T15:00:00"
+  },
+  {
+    "review_id": 30,
+    "product_id": 7,
+    "shopper_id": 4,
+    "rating": 5,
+    "review_text": "Zero gaskets to fail, silky laminar pour control, and the matte black stainless steel looks museum-worthy on my kitchen counter.",
+    "created_at": "2026-11-21T22:00:00"
+  },
+  {
+    "review_id": 31,
+    "product_id": 7,
+    "shopper_id": 20,
+    "rating": 5,
+    "review_text": "Best minimalist coffee gift I have ever given. Heats fast on induction and pours with surgical precision.",
+    "created_at": "2026-11-16T16:00:00"
+  },
+  {
+    "review_id": 32,
+    "product_id": 8,
+    "shopper_id": 1,
+    "rating": 5,
+    "review_text": "Dropped it straight into a kayak rapid\u2014floated right back up without skipping a beat! IPX7 rating is legit and solar panel kept it topped up all weekend.",
+    "created_at": "2026-11-14T16:00:00"
+  },
+  {
+    "review_id": 33,
+    "product_id": 8,
+    "shopper_id": 21,
+    "rating": 5,
+    "review_text": "Punchy bass for a 310g speaker and TSA carry-on safe battery. Clipped to my pack for a 3-day camp trip.",
+    "created_at": "2026-11-17T09:00:00"
+  },
+  {
+    "review_id": 34,
+    "product_id": 8,
+    "shopper_id": 22,
+    "rating": 4,
+    "review_text": "Great rugged outdoor speaker. Solar charging is more of a daytime trickle boost than a full charge, USB-C tops it up fast.",
+    "created_at": "2026-11-27T02:00:00"
+  },
+  {
+    "review_id": 35,
+    "product_id": 9,
+    "shopper_id": 1,
+    "rating": 5,
+    "review_text": "Wore this MERINO-250 base layer four straight days on a snowy winter hike in Hokkaido\u2014warm, breathable, and zero odor.",
+    "created_at": "2026-12-05T18:00:00"
+  },
+  {
+    "review_id": 36,
+    "product_id": 9,
+    "shopper_id": 23,
+    "rating": 5,
+    "review_text": "Buttery soft against the skin with zero itch. Worth every penny for cold-weather trekking.",
+    "created_at": "2026-11-27T20:00:00"
+  },
+  {
+    "review_id": 37,
+    "product_id": 13,
+    "shopper_id": 10,
+    "rating": 3,
+    "review_text": "CloudForm GTX-200 Trail Shoe: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-18T23:00:00"
+  },
+  {
+    "review_id": 38,
+    "product_id": 13,
+    "shopper_id": 10,
+    "rating": 3,
+    "review_text": "CloudForm GTX-200 Trail Shoe: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-12T17:00:00"
+  },
+  {
+    "review_id": 39,
+    "product_id": 13,
+    "shopper_id": 22,
+    "rating": 4,
+    "review_text": "CloudForm GTX-200 Trail Shoe: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-10-27T03:00:00"
+  },
+  {
+    "review_id": 40,
+    "product_id": 14,
+    "shopper_id": 10,
+    "rating": 5,
+    "review_text": "RidgeGrip GTX-300 Marathon Trainer: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-03T15:00:00"
+  },
+  {
+    "review_id": 41,
+    "product_id": 14,
+    "shopper_id": 11,
+    "rating": 5,
+    "review_text": "RidgeGrip GTX-300 Marathon Trainer: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-10-30T19:00:00"
+  },
+  {
+    "review_id": 42,
+    "product_id": 15,
+    "shopper_id": 6,
+    "rating": 4,
+    "review_text": "Stratos EVA-90 Waterproof Hiker: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-07T16:00:00"
+  },
+  {
+    "review_id": 43,
+    "product_id": 15,
+    "shopper_id": 21,
+    "rating": 3,
+    "review_text": "Stratos EVA-90 Waterproof Hiker: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-05T18:00:00"
+  },
+  {
+    "review_id": 44,
+    "product_id": 15,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "Stratos EVA-90 Waterproof Hiker: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-10-26T06:00:00"
+  },
+  {
+    "review_id": 45,
+    "product_id": 16,
+    "shopper_id": 3,
+    "rating": 4,
+    "review_text": "PebbleFlex VIB-5M Knit Sneaker: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-07T20:00:00"
+  },
+  {
+    "review_id": 46,
+    "product_id": 16,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "PebbleFlex VIB-5M Knit Sneaker: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-07T03:00:00"
+  },
+  {
+    "review_id": 47,
+    "product_id": 17,
+    "shopper_id": 8,
+    "rating": 3,
+    "review_text": "AlpineLock ARCH-PRO Stability Runner: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-12-02T02:00:00"
+  },
+  {
+    "review_id": 48,
+    "product_id": 17,
+    "shopper_id": 4,
+    "rating": 5,
+    "review_text": "AlpineLock ARCH-PRO Stability Runner: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-03T08:00:00"
+  },
+  {
+    "review_id": 49,
+    "product_id": 18,
+    "shopper_id": 11,
+    "rating": 5,
+    "review_text": "Velocity ZERO-DROP Recovery Slide: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-02T20:00:00"
+  },
+  {
+    "review_id": 50,
+    "product_id": 18,
+    "shopper_id": 18,
+    "rating": 2,
+    "review_text": "Velocity ZERO-DROP Recovery Slide: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-06T02:00:00"
+  },
+  {
+    "review_id": 51,
+    "product_id": 18,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "Velocity ZERO-DROP Recovery Slide: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-10T07:00:00"
+  },
+  {
+    "review_id": 52,
+    "product_id": 19,
+    "shopper_id": 8,
+    "rating": 3,
+    "review_text": "Canyon GTX-200 Trail Shoe: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-11-06T19:00:00"
+  },
+  {
+    "review_id": 53,
+    "product_id": 19,
+    "shopper_id": 11,
+    "rating": 4,
+    "review_text": "Canyon GTX-200 Trail Shoe: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-23T07:00:00"
+  },
+  {
+    "review_id": 54,
+    "product_id": 19,
+    "shopper_id": 13,
+    "rating": 4,
+    "review_text": "Canyon GTX-200 Trail Shoe: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-29T08:00:00"
+  },
+  {
+    "review_id": 55,
+    "product_id": 20,
+    "shopper_id": 11,
+    "rating": 3,
+    "review_text": "BreezeStep GTX-300 Marathon Trainer: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-12T02:00:00"
+  },
+  {
+    "review_id": 56,
+    "product_id": 20,
+    "shopper_id": 13,
+    "rating": 5,
+    "review_text": "BreezeStep GTX-300 Marathon Trainer: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-25T02:00:00"
+  },
+  {
+    "review_id": 57,
+    "product_id": 21,
+    "shopper_id": 10,
+    "rating": 2,
+    "review_text": "CloudForm EVA-90 Knit Sneaker: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-12-08T04:00:00"
+  },
+  {
+    "review_id": 58,
+    "product_id": 21,
+    "shopper_id": 24,
+    "rating": 3,
+    "review_text": "CloudForm EVA-90 Knit Sneaker: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-03T16:00:00"
+  },
+  {
+    "review_id": 59,
+    "product_id": 22,
+    "shopper_id": 13,
+    "rating": 5,
+    "review_text": "RidgeGrip VIB-5M Stability Runner: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-07T15:00:00"
+  },
+  {
+    "review_id": 60,
+    "product_id": 22,
+    "shopper_id": 20,
+    "rating": 5,
+    "review_text": "RidgeGrip VIB-5M Stability Runner: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-09T11:00:00"
+  },
+  {
+    "review_id": 61,
+    "product_id": 23,
+    "shopper_id": 5,
+    "rating": 1,
+    "review_text": "Stratos ARCH-PRO Recovery Slide: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-10-28T02:00:00"
+  },
+  {
+    "review_id": 62,
+    "product_id": 23,
+    "shopper_id": 11,
+    "rating": 1,
+    "review_text": "Stratos ARCH-PRO Recovery Slide: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-11-22T03:00:00"
+  },
+  {
+    "review_id": 63,
+    "product_id": 24,
+    "shopper_id": 9,
+    "rating": 5,
+    "review_text": "PebbleFlex ZERO-DROP Trail Shoe: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-21T02:00:00"
+  },
+  {
+    "review_id": 64,
+    "product_id": 24,
+    "shopper_id": 18,
+    "rating": 3,
+    "review_text": "PebbleFlex ZERO-DROP Trail Shoe: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-12-06T16:00:00"
+  },
+  {
+    "review_id": 65,
+    "product_id": 25,
+    "shopper_id": 21,
+    "rating": 2,
+    "review_text": "AlpineLock GTX-200 Marathon Trainer: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-10-28T13:00:00"
+  },
+  {
+    "review_id": 66,
+    "product_id": 25,
+    "shopper_id": 20,
+    "rating": 4,
+    "review_text": "AlpineLock GTX-200 Marathon Trainer: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-26T15:00:00"
+  },
+  {
+    "review_id": 67,
+    "product_id": 26,
+    "shopper_id": 15,
+    "rating": 5,
+    "review_text": "Velocity GTX-300 Waterproof Hiker: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-02T09:00:00"
+  },
+  {
+    "review_id": 68,
+    "product_id": 26,
+    "shopper_id": 20,
+    "rating": 3,
+    "review_text": "Velocity GTX-300 Waterproof Hiker: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-27T20:00:00"
+  },
+  {
+    "review_id": 69,
+    "product_id": 27,
+    "shopper_id": 19,
+    "rating": 3,
+    "review_text": "Canyon EVA-90 Knit Sneaker: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-19T12:00:00"
+  },
+  {
+    "review_id": 70,
+    "product_id": 27,
+    "shopper_id": 13,
+    "rating": 5,
+    "review_text": "Canyon EVA-90 Knit Sneaker: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-10-26T03:00:00"
+  },
+  {
+    "review_id": 71,
+    "product_id": 28,
+    "shopper_id": 22,
+    "rating": 4,
+    "review_text": "BreezeStep VIB-5M Stability Runner: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-10-25T06:00:00"
+  },
+  {
+    "review_id": 72,
+    "product_id": 28,
+    "shopper_id": 18,
+    "rating": 4,
+    "review_text": "BreezeStep VIB-5M Stability Runner: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-12-06T04:00:00"
+  },
+  {
+    "review_id": 73,
+    "product_id": 29,
+    "shopper_id": 11,
+    "rating": 3,
+    "review_text": "CloudForm ARCH-PRO Trail Shoe: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-05T19:00:00"
+  },
+  {
+    "review_id": 74,
+    "product_id": 29,
+    "shopper_id": 12,
+    "rating": 5,
+    "review_text": "CloudForm ARCH-PRO Trail Shoe: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-12-02T02:00:00"
+  },
+  {
+    "review_id": 75,
+    "product_id": 29,
+    "shopper_id": 24,
+    "rating": 5,
+    "review_text": "CloudForm ARCH-PRO Trail Shoe: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-11T10:00:00"
+  },
+  {
+    "review_id": 76,
+    "product_id": 30,
+    "shopper_id": 19,
+    "rating": 5,
+    "review_text": "RidgeGrip ZERO-DROP Marathon Trainer: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-10T16:00:00"
+  },
+  {
+    "review_id": 77,
+    "product_id": 30,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "RidgeGrip ZERO-DROP Marathon Trainer: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-21T01:00:00"
+  },
+  {
+    "review_id": 78,
+    "product_id": 30,
+    "shopper_id": 13,
+    "rating": 3,
+    "review_text": "RidgeGrip ZERO-DROP Marathon Trainer: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-10-29T18:00:00"
+  },
+  {
+    "review_id": 79,
+    "product_id": 31,
+    "shopper_id": 12,
+    "rating": 5,
+    "review_text": "Stratos GTX-200 Waterproof Hiker: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-07T09:00:00"
+  },
+  {
+    "review_id": 80,
+    "product_id": 31,
+    "shopper_id": 23,
+    "rating": 3,
+    "review_text": "Stratos GTX-200 Waterproof Hiker: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-20T20:00:00"
+  },
+  {
+    "review_id": 81,
+    "product_id": 31,
+    "shopper_id": 8,
+    "rating": 1,
+    "review_text": "Stratos GTX-200 Waterproof Hiker: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-26T13:00:00"
+  },
+  {
+    "review_id": 82,
+    "product_id": 32,
+    "shopper_id": 16,
+    "rating": 4,
+    "review_text": "PebbleFlex GTX-300 Knit Sneaker: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-10-27T17:00:00"
+  },
+  {
+    "review_id": 83,
+    "product_id": 32,
+    "shopper_id": 13,
+    "rating": 4,
+    "review_text": "PebbleFlex GTX-300 Knit Sneaker: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-20T08:00:00"
+  },
+  {
+    "review_id": 84,
+    "product_id": 32,
+    "shopper_id": 12,
+    "rating": 3,
+    "review_text": "PebbleFlex GTX-300 Knit Sneaker: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-10-26T21:00:00"
+  },
+  {
+    "review_id": 85,
+    "product_id": 33,
+    "shopper_id": 12,
+    "rating": 5,
+    "review_text": "AlpineLock EVA-90 Stability Runner: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-03T05:00:00"
+  },
+  {
+    "review_id": 86,
+    "product_id": 33,
+    "shopper_id": 8,
+    "rating": 3,
+    "review_text": "AlpineLock EVA-90 Stability Runner: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-19T07:00:00"
+  },
+  {
+    "review_id": 87,
+    "product_id": 33,
+    "shopper_id": 18,
+    "rating": 4,
+    "review_text": "AlpineLock EVA-90 Stability Runner: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-30T16:00:00"
+  },
+  {
+    "review_id": 88,
+    "product_id": 34,
+    "shopper_id": 20,
+    "rating": 5,
+    "review_text": "Velocity VIB-5M Recovery Slide: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-10-31T23:00:00"
+  },
+  {
+    "review_id": 89,
+    "product_id": 34,
+    "shopper_id": 12,
+    "rating": 4,
+    "review_text": "Velocity VIB-5M Recovery Slide: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-20T08:00:00"
+  },
+  {
+    "review_id": 90,
+    "product_id": 35,
+    "shopper_id": 18,
+    "rating": 4,
+    "review_text": "Transit TSA-24L Daypack 24L: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-12-06T14:00:00"
+  },
+  {
+    "review_id": 91,
+    "product_id": 35,
+    "shopper_id": 19,
+    "rating": 4,
+    "review_text": "Transit TSA-24L Daypack 24L: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-12-02T15:00:00"
+  },
+  {
+    "review_id": 92,
+    "product_id": 36,
+    "shopper_id": 9,
+    "rating": 5,
+    "review_text": "Metro TSA-30L Compression Cube Set: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-27T14:00:00"
+  },
+  {
+    "review_id": 93,
+    "product_id": 36,
+    "shopper_id": 16,
+    "rating": 2,
+    "review_text": "Metro TSA-30L Compression Cube Set: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-12-04T03:00:00"
+  },
+  {
+    "review_id": 94,
+    "product_id": 36,
+    "shopper_id": 10,
+    "rating": 4,
+    "review_text": "Metro TSA-30L Compression Cube Set: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-28T21:00:00"
+  },
+  {
+    "review_id": 95,
+    "product_id": 37,
+    "shopper_id": 20,
+    "rating": 1,
+    "review_text": "Voyager RFID-PRO Tech Pouch: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-11T20:00:00"
+  },
+  {
+    "review_id": 96,
+    "product_id": 37,
+    "shopper_id": 15,
+    "rating": 3,
+    "review_text": "Voyager RFID-PRO Tech Pouch: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-05T03:00:00"
+  },
+  {
+    "review_id": 97,
+    "product_id": 38,
+    "shopper_id": 2,
+    "rating": 5,
+    "review_text": "Apex CORDURA-500 Weekender Duffel 45L: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-01T20:00:00"
+  },
+  {
+    "review_id": 98,
+    "product_id": 38,
+    "shopper_id": 9,
+    "rating": 4,
+    "review_text": "Apex CORDURA-500 Weekender Duffel 45L: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-10-29T09:00:00"
+  },
+  {
+    "review_id": 99,
+    "product_id": 38,
+    "shopper_id": 18,
+    "rating": 3,
+    "review_text": "Apex CORDURA-500 Weekender Duffel 45L: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-23T10:00:00"
+  },
+  {
+    "review_id": 100,
+    "product_id": 39,
+    "shopper_id": 16,
+    "rating": 5,
+    "review_text": "Stealth 16-INCH Crossbody Sling 6L: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-10-24T20:00:00"
+  },
+  {
+    "review_id": 101,
+    "product_id": 39,
+    "shopper_id": 15,
+    "rating": 4,
+    "review_text": "Stealth 16-INCH Crossbody Sling 6L: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-19T17:00:00"
+  },
+  {
+    "review_id": 102,
+    "product_id": 40,
+    "shopper_id": 22,
+    "rating": 3,
+    "review_text": "Feather YKK-AQ Laptop Brief 16-INCH: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-10-28T21:00:00"
+  },
+  {
+    "review_id": 103,
+    "product_id": 40,
+    "shopper_id": 18,
+    "rating": 3,
+    "review_text": "Feather YKK-AQ Laptop Brief 16-INCH: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-11T12:00:00"
+  },
+  {
+    "review_id": 104,
+    "product_id": 41,
+    "shopper_id": 6,
+    "rating": 5,
+    "review_text": "Modular TSA-24L Daypack 24L: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-12-04T14:00:00"
+  },
+  {
+    "review_id": 105,
+    "product_id": 41,
+    "shopper_id": 15,
+    "rating": 3,
+    "review_text": "Modular TSA-24L Daypack 24L: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-11-02T06:00:00"
+  },
+  {
+    "review_id": 106,
+    "product_id": 42,
+    "shopper_id": 18,
+    "rating": 5,
+    "review_text": "Cabin TSA-30L Compression Cube Set: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-20T23:00:00"
+  },
+  {
+    "review_id": 107,
+    "product_id": 42,
+    "shopper_id": 24,
+    "rating": 4,
+    "review_text": "Cabin TSA-30L Compression Cube Set: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-12-06T02:00:00"
+  },
+  {
+    "review_id": 108,
+    "product_id": 43,
+    "shopper_id": 19,
+    "rating": 4,
+    "review_text": "Transit RFID-PRO Weekender Duffel 45L: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-23T18:00:00"
+  },
+  {
+    "review_id": 109,
+    "product_id": 43,
+    "shopper_id": 6,
+    "rating": 4,
+    "review_text": "Transit RFID-PRO Weekender Duffel 45L: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-02T14:00:00"
+  },
+  {
+    "review_id": 110,
+    "product_id": 43,
+    "shopper_id": 14,
+    "rating": 5,
+    "review_text": "Transit RFID-PRO Weekender Duffel 45L: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-26T21:00:00"
+  },
+  {
+    "review_id": 111,
+    "product_id": 44,
+    "shopper_id": 11,
+    "rating": 2,
+    "review_text": "Metro CORDURA-500 Crossbody Sling 6L: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-11-12T05:00:00"
+  },
+  {
+    "review_id": 112,
+    "product_id": 44,
+    "shopper_id": 23,
+    "rating": 3,
+    "review_text": "Metro CORDURA-500 Crossbody Sling 6L: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-17T02:00:00"
+  },
+  {
+    "review_id": 113,
+    "product_id": 44,
+    "shopper_id": 3,
+    "rating": 5,
+    "review_text": "Metro CORDURA-500 Crossbody Sling 6L: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-12-06T01:00:00"
+  },
+  {
+    "review_id": 114,
+    "product_id": 45,
+    "shopper_id": 22,
+    "rating": 4,
+    "review_text": "Voyager 16-INCH Laptop Brief 16-INCH: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-06T15:00:00"
+  },
+  {
+    "review_id": 115,
+    "product_id": 45,
+    "shopper_id": 17,
+    "rating": 2,
+    "review_text": "Voyager 16-INCH Laptop Brief 16-INCH: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-12-05T09:00:00"
+  },
+  {
+    "review_id": 116,
+    "product_id": 45,
+    "shopper_id": 9,
+    "rating": 5,
+    "review_text": "Voyager 16-INCH Laptop Brief 16-INCH: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-12-05T09:00:00"
+  },
+  {
+    "review_id": 117,
+    "product_id": 46,
+    "shopper_id": 1,
+    "rating": 2,
+    "review_text": "Apex YKK-AQ Daypack 24L: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-07T12:00:00"
+  },
+  {
+    "review_id": 118,
+    "product_id": 46,
+    "shopper_id": 18,
+    "rating": 1,
+    "review_text": "Apex YKK-AQ Daypack 24L: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-28T06:00:00"
+  },
+  {
+    "review_id": 119,
+    "product_id": 47,
+    "shopper_id": 4,
+    "rating": 4,
+    "review_text": "Stealth TSA-24L Compression Cube Set: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-12-01T01:00:00"
+  },
+  {
+    "review_id": 120,
+    "product_id": 47,
+    "shopper_id": 23,
+    "rating": 4,
+    "review_text": "Stealth TSA-24L Compression Cube Set: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-19T23:00:00"
+  },
+  {
+    "review_id": 121,
+    "product_id": 48,
+    "shopper_id": 18,
+    "rating": 5,
+    "review_text": "Feather TSA-30L Tech Pouch: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-23T01:00:00"
+  },
+  {
+    "review_id": 122,
+    "product_id": 48,
+    "shopper_id": 5,
+    "rating": 4,
+    "review_text": "Feather TSA-30L Tech Pouch: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-05T16:00:00"
+  },
+  {
+    "review_id": 123,
+    "product_id": 48,
+    "shopper_id": 9,
+    "rating": 2,
+    "review_text": "Feather TSA-30L Tech Pouch: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-11-16T23:00:00"
+  },
+  {
+    "review_id": 124,
+    "product_id": 49,
+    "shopper_id": 16,
+    "rating": 5,
+    "review_text": "Modular RFID-PRO Weekender Duffel 45L: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-10-31T18:00:00"
+  },
+  {
+    "review_id": 125,
+    "product_id": 49,
+    "shopper_id": 11,
+    "rating": 2,
+    "review_text": "Modular RFID-PRO Weekender Duffel 45L: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-08T04:00:00"
+  },
+  {
+    "review_id": 126,
+    "product_id": 50,
+    "shopper_id": 19,
+    "rating": 5,
+    "review_text": "Cabin CORDURA-500 Crossbody Sling 6L: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-10-25T08:00:00"
+  },
+  {
+    "review_id": 127,
+    "product_id": 50,
+    "shopper_id": 16,
+    "rating": 5,
+    "review_text": "Cabin CORDURA-500 Crossbody Sling 6L: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-17T16:00:00"
+  },
+  {
+    "review_id": 128,
+    "product_id": 50,
+    "shopper_id": 21,
+    "rating": 3,
+    "review_text": "Cabin CORDURA-500 Crossbody Sling 6L: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-13T18:00:00"
+  },
+  {
+    "review_id": 129,
+    "product_id": 51,
+    "shopper_id": 11,
+    "rating": 4,
+    "review_text": "Transit 16-INCH Daypack 24L: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-05T21:00:00"
+  },
+  {
+    "review_id": 130,
+    "product_id": 51,
+    "shopper_id": 1,
+    "rating": 2,
+    "review_text": "Transit 16-INCH Daypack 24L: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-11-05T01:00:00"
+  },
+  {
+    "review_id": 131,
+    "product_id": 52,
+    "shopper_id": 11,
+    "rating": 4,
+    "review_text": "Metro YKK-AQ Compression Cube Set: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-08T07:00:00"
+  },
+  {
+    "review_id": 132,
+    "product_id": 52,
+    "shopper_id": 18,
+    "rating": 5,
+    "review_text": "Metro YKK-AQ Compression Cube Set: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-16T18:00:00"
+  },
+  {
+    "review_id": 133,
+    "product_id": 53,
+    "shopper_id": 3,
+    "rating": 2,
+    "review_text": "Voyager TSA-24L Tech Pouch: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-12-05T20:00:00"
+  },
+  {
+    "review_id": 134,
+    "product_id": 53,
+    "shopper_id": 4,
+    "rating": 5,
+    "review_text": "Voyager TSA-24L Tech Pouch: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-12-03T02:00:00"
+  },
+  {
+    "review_id": 135,
+    "product_id": 53,
+    "shopper_id": 6,
+    "rating": 3,
+    "review_text": "Voyager TSA-24L Tech Pouch: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-12-02T01:00:00"
+  },
+  {
+    "review_id": 136,
+    "product_id": 54,
+    "shopper_id": 12,
+    "rating": 1,
+    "review_text": "Apex TSA-30L Weekender Duffel 45L: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-12-05T06:00:00"
+  },
+  {
+    "review_id": 137,
+    "product_id": 54,
+    "shopper_id": 19,
+    "rating": 4,
+    "review_text": "Apex TSA-30L Weekender Duffel 45L: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-05T02:00:00"
+  },
+  {
+    "review_id": 138,
+    "product_id": 54,
+    "shopper_id": 3,
+    "rating": 3,
+    "review_text": "Apex TSA-30L Weekender Duffel 45L: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-28T10:00:00"
+  },
+  {
+    "review_id": 139,
+    "product_id": 55,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "Stealth RFID-PRO Crossbody Sling 6L: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-01T11:00:00"
+  },
+  {
+    "review_id": 140,
+    "product_id": 55,
+    "shopper_id": 1,
+    "rating": 5,
+    "review_text": "Stealth RFID-PRO Crossbody Sling 6L: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-21T18:00:00"
+  },
+  {
+    "review_id": 141,
+    "product_id": 55,
+    "shopper_id": 6,
+    "rating": 2,
+    "review_text": "Stealth RFID-PRO Crossbody Sling 6L: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-10-25T22:00:00"
+  },
+  {
+    "review_id": 142,
+    "product_id": 56,
+    "shopper_id": 14,
+    "rating": 5,
+    "review_text": "Feather CORDURA-500 Laptop Brief 16-INCH: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-18T19:00:00"
+  },
+  {
+    "review_id": 143,
+    "product_id": 56,
+    "shopper_id": 13,
+    "rating": 3,
+    "review_text": "Feather CORDURA-500 Laptop Brief 16-INCH: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-19T09:00:00"
+  },
+  {
+    "review_id": 144,
+    "product_id": 57,
+    "shopper_id": 10,
+    "rating": 5,
+    "review_text": "Breeze MERINO-150 Linen Trouser: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-15T21:00:00"
+  },
+  {
+    "review_id": 145,
+    "product_id": 57,
+    "shopper_id": 9,
+    "rating": 2,
+    "review_text": "Breeze MERINO-150 Linen Trouser: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-10-27T03:00:00"
+  },
+  {
+    "review_id": 146,
+    "product_id": 57,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "Breeze MERINO-150 Linen Trouser: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-07T06:00:00"
+  },
+  {
+    "review_id": 147,
+    "product_id": 58,
+    "shopper_id": 24,
+    "rating": 4,
+    "review_text": "Glacier SPF50 3-Layer Rain Jacket: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-21T18:00:00"
+  },
+  {
+    "review_id": 148,
+    "product_id": 58,
+    "shopper_id": 4,
+    "rating": 3,
+    "review_text": "Glacier SPF50 3-Layer Rain Jacket: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-11-29T19:00:00"
+  },
+  {
+    "review_id": 149,
+    "product_id": 58,
+    "shopper_id": 19,
+    "rating": 1,
+    "review_text": "Glacier SPF50 3-Layer Rain Jacket: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-11-10T14:00:00"
+  },
+  {
+    "review_id": 150,
+    "product_id": 59,
+    "shopper_id": 24,
+    "rating": 3,
+    "review_text": "Tropic 3L-SHELL Packable Down Vest: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-20T05:00:00"
+  },
+  {
+    "review_id": 151,
+    "product_id": 59,
+    "shopper_id": 17,
+    "rating": 4,
+    "review_text": "Tropic 3L-SHELL Packable Down Vest: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-04T04:00:00"
+  },
+  {
+    "review_id": 152,
+    "product_id": 59,
+    "shopper_id": 10,
+    "rating": 5,
+    "review_text": "Tropic 3L-SHELL Packable Down Vest: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-22T00:00:00"
+  },
+  {
+    "review_id": 153,
+    "product_id": 60,
+    "shopper_id": 8,
+    "rating": 3,
+    "review_text": "StormShield LINEN-140 Merino Travel Tee: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-12-04T11:00:00"
+  },
+  {
+    "review_id": 154,
+    "product_id": 60,
+    "shopper_id": 13,
+    "rating": 2,
+    "review_text": "StormShield LINEN-140 Merino Travel Tee: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-15T13:00:00"
+  },
+  {
+    "review_id": 155,
+    "product_id": 60,
+    "shopper_id": 24,
+    "rating": 4,
+    "review_text": "StormShield LINEN-140 Merino Travel Tee: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-14T18:00:00"
+  },
+  {
+    "review_id": 156,
+    "product_id": 61,
+    "shopper_id": 16,
+    "rating": 5,
+    "review_text": "Nimbus DWR-ECO Stretch Chino: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-10-26T08:00:00"
+  },
+  {
+    "review_id": 157,
+    "product_id": 61,
+    "shopper_id": 3,
+    "rating": 5,
+    "review_text": "Nimbus DWR-ECO Stretch Chino: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-23T19:00:00"
+  },
+  {
+    "review_id": 158,
+    "product_id": 61,
+    "shopper_id": 4,
+    "rating": 5,
+    "review_text": "Nimbus DWR-ECO Stretch Chino: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-10-28T02:00:00"
+  },
+  {
+    "review_id": 159,
+    "product_id": 62,
+    "shopper_id": 4,
+    "rating": 4,
+    "review_text": "Kinetic 4WAY-ST UPF Resort Dress: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-07T12:00:00"
+  },
+  {
+    "review_id": 160,
+    "product_id": 62,
+    "shopper_id": 22,
+    "rating": 4,
+    "review_text": "Kinetic 4WAY-ST UPF Resort Dress: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-09T04:00:00"
+  },
+  {
+    "review_id": 161,
+    "product_id": 63,
+    "shopper_id": 16,
+    "rating": 4,
+    "review_text": "Terracotta MERINO-150 Linen Trouser: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-10-28T12:00:00"
+  },
+  {
+    "review_id": 162,
+    "product_id": 63,
+    "shopper_id": 7,
+    "rating": 5,
+    "review_text": "Terracotta MERINO-150 Linen Trouser: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-10-25T04:00:00"
+  },
+  {
+    "review_id": 163,
+    "product_id": 63,
+    "shopper_id": 12,
+    "rating": 4,
+    "review_text": "Terracotta MERINO-150 Linen Trouser: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-12-01T18:00:00"
+  },
+  {
+    "review_id": 164,
+    "product_id": 64,
+    "shopper_id": 3,
+    "rating": 5,
+    "review_text": "Horizon SPF50 3-Layer Rain Jacket: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-12-01T01:00:00"
+  },
+  {
+    "review_id": 165,
+    "product_id": 64,
+    "shopper_id": 1,
+    "rating": 3,
+    "review_text": "Horizon SPF50 3-Layer Rain Jacket: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-10-28T20:00:00"
+  },
+  {
+    "review_id": 166,
+    "product_id": 64,
+    "shopper_id": 7,
+    "rating": 5,
+    "review_text": "Horizon SPF50 3-Layer Rain Jacket: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-29T21:00:00"
+  },
+  {
+    "review_id": 167,
+    "product_id": 65,
+    "shopper_id": 7,
+    "rating": 3,
+    "review_text": "Breeze 3L-SHELL Merino Travel Tee: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-11-24T21:00:00"
+  },
+  {
+    "review_id": 168,
+    "product_id": 65,
+    "shopper_id": 20,
+    "rating": 3,
+    "review_text": "Breeze 3L-SHELL Merino Travel Tee: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-11-17T11:00:00"
+  },
+  {
+    "review_id": 169,
+    "product_id": 66,
+    "shopper_id": 6,
+    "rating": 4,
+    "review_text": "Glacier LINEN-140 Stretch Chino: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-04T07:00:00"
+  },
+  {
+    "review_id": 170,
+    "product_id": 66,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "Glacier LINEN-140 Stretch Chino: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-12-08T04:00:00"
+  },
+  {
+    "review_id": 171,
+    "product_id": 67,
+    "shopper_id": 14,
+    "rating": 5,
+    "review_text": "Tropic DWR-ECO UPF Resort Dress: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-29T16:00:00"
+  },
+  {
+    "review_id": 172,
+    "product_id": 67,
+    "shopper_id": 17,
+    "rating": 4,
+    "review_text": "Tropic DWR-ECO UPF Resort Dress: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-10T04:00:00"
+  },
+  {
+    "review_id": 173,
+    "product_id": 67,
+    "shopper_id": 2,
+    "rating": 5,
+    "review_text": "Tropic DWR-ECO UPF Resort Dress: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-23T20:00:00"
+  },
+  {
+    "review_id": 174,
+    "product_id": 68,
+    "shopper_id": 14,
+    "rating": 4,
+    "review_text": "StormShield 4WAY-ST Linen Trouser: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-08T03:00:00"
+  },
+  {
+    "review_id": 175,
+    "product_id": 68,
+    "shopper_id": 3,
+    "rating": 3,
+    "review_text": "StormShield 4WAY-ST Linen Trouser: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-10T13:00:00"
+  },
+  {
+    "review_id": 176,
+    "product_id": 68,
+    "shopper_id": 20,
+    "rating": 4,
+    "review_text": "StormShield 4WAY-ST Linen Trouser: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-30T07:00:00"
+  },
+  {
+    "review_id": 177,
+    "product_id": 69,
+    "shopper_id": 14,
+    "rating": 5,
+    "review_text": "Nimbus MERINO-150 3-Layer Rain Jacket: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-05T20:00:00"
+  },
+  {
+    "review_id": 178,
+    "product_id": 69,
+    "shopper_id": 15,
+    "rating": 4,
+    "review_text": "Nimbus MERINO-150 3-Layer Rain Jacket: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-25T02:00:00"
+  },
+  {
+    "review_id": 179,
+    "product_id": 69,
+    "shopper_id": 14,
+    "rating": 2,
+    "review_text": "Nimbus MERINO-150 3-Layer Rain Jacket: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-11-09T03:00:00"
+  },
+  {
+    "review_id": 180,
+    "product_id": 70,
+    "shopper_id": 22,
+    "rating": 5,
+    "review_text": "Kinetic SPF50 Packable Down Vest: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-15T11:00:00"
+  },
+  {
+    "review_id": 181,
+    "product_id": 70,
+    "shopper_id": 14,
+    "rating": 1,
+    "review_text": "Kinetic SPF50 Packable Down Vest: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-12-03T13:00:00"
+  },
+  {
+    "review_id": 182,
+    "product_id": 71,
+    "shopper_id": 2,
+    "rating": 3,
+    "review_text": "Terracotta 3L-SHELL Merino Travel Tee: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-29T22:00:00"
+  },
+  {
+    "review_id": 183,
+    "product_id": 71,
+    "shopper_id": 22,
+    "rating": 5,
+    "review_text": "Terracotta 3L-SHELL Merino Travel Tee: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-12T04:00:00"
+  },
+  {
+    "review_id": 184,
+    "product_id": 72,
+    "shopper_id": 12,
+    "rating": 1,
+    "review_text": "Horizon LINEN-140 Stretch Chino: Stitching on the side pocket came loose after a few trips. Customer support replaced it quickly.",
+    "created_at": "2026-10-31T06:00:00"
+  },
+  {
+    "review_id": 185,
+    "product_id": 72,
+    "shopper_id": 8,
+    "rating": 4,
+    "review_text": "Horizon LINEN-140 Stretch Chino: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-10-27T00:00:00"
+  },
+  {
+    "review_id": 186,
+    "product_id": 72,
+    "shopper_id": 4,
+    "rating": 3,
+    "review_text": "Horizon LINEN-140 Stretch Chino: Works fine as advertised, nothing mind-blowing but gets the job done reliably.",
+    "created_at": "2026-11-03T04:00:00"
+  },
+  {
+    "review_id": 187,
+    "product_id": 73,
+    "shopper_id": 22,
+    "rating": 5,
+    "review_text": "Breeze DWR-ECO Linen Trouser: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-10-29T20:00:00"
+  },
+  {
+    "review_id": 188,
+    "product_id": 73,
+    "shopper_id": 9,
+    "rating": 4,
+    "review_text": "Breeze DWR-ECO Linen Trouser: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-10-26T17:00:00"
+  },
+  {
+    "review_id": 189,
+    "product_id": 73,
+    "shopper_id": 1,
+    "rating": 5,
+    "review_text": "Breeze DWR-ECO Linen Trouser: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-17T04:00:00"
+  },
+  {
+    "review_id": 190,
+    "product_id": 74,
+    "shopper_id": 21,
+    "rating": 2,
+    "review_text": "Glacier 4WAY-ST 3-Layer Rain Jacket: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-11-28T16:00:00"
+  },
+  {
+    "review_id": 191,
+    "product_id": 74,
+    "shopper_id": 13,
+    "rating": 1,
+    "review_text": "Glacier 4WAY-ST 3-Layer Rain Jacket: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-05T09:00:00"
+  },
+  {
+    "review_id": 192,
+    "product_id": 75,
+    "shopper_id": 11,
+    "rating": 4,
+    "review_text": "Tropic MERINO-150 Packable Down Vest: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-18T16:00:00"
+  },
+  {
+    "review_id": 193,
+    "product_id": 75,
+    "shopper_id": 2,
+    "rating": 3,
+    "review_text": "Tropic MERINO-150 Packable Down Vest: Good quality overall; shipping took a couple extra days than estimated.",
+    "created_at": "2026-10-31T13:00:00"
+  },
+  {
+    "review_id": 194,
+    "product_id": 75,
+    "shopper_id": 22,
+    "rating": 4,
+    "review_text": "Tropic MERINO-150 Packable Down Vest: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-21T01:00:00"
+  },
+  {
+    "review_id": 195,
+    "product_id": 76,
+    "shopper_id": 17,
+    "rating": 5,
+    "review_text": "StormShield SPF50 Merino Travel Tee: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-21T09:00:00"
+  },
+  {
+    "review_id": 196,
+    "product_id": 76,
+    "shopper_id": 22,
+    "rating": 5,
+    "review_text": "StormShield SPF50 Merino Travel Tee: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-19T18:00:00"
+  },
+  {
+    "review_id": 197,
+    "product_id": 76,
+    "shopper_id": 20,
+    "rating": 5,
+    "review_text": "StormShield SPF50 Merino Travel Tee: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-24T03:00:00"
+  },
+  {
+    "review_id": 198,
+    "product_id": 77,
+    "shopper_id": 10,
+    "rating": 5,
+    "review_text": "Nimbus 3L-SHELL Stretch Chino: Exactly as described in the specs. Comfortable, thoughtfully designed, and great value for the price.",
+    "created_at": "2026-11-30T07:00:00"
+  },
+  {
+    "review_id": 199,
+    "product_id": 77,
+    "shopper_id": 5,
+    "rating": 4,
+    "review_text": "Nimbus 3L-SHELL Stretch Chino: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-11T10:00:00"
+  },
+  {
+    "review_id": 200,
+    "product_id": 78,
+    "shopper_id": 12,
+    "rating": 4,
+    "review_text": "Kinetic LINEN-140 UPF Resort Dress: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-11-02T18:00:00"
+  },
+  {
+    "review_id": 201,
+    "product_id": 78,
+    "shopper_id": 3,
+    "rating": 4,
+    "review_text": "Kinetic LINEN-140 UPF Resort Dress: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-12-07T01:00:00"
+  },
+  {
+    "review_id": 202,
+    "product_id": 78,
+    "shopper_id": 21,
+    "rating": 2,
+    "review_text": "Kinetic LINEN-140 UPF Resort Dress: A bit pricier than alternatives, and the zipper feels stiff out of the box.",
+    "created_at": "2026-11-12T17:00:00"
+  },
+  {
+    "review_id": 203,
+    "product_id": 79,
+    "shopper_id": 20,
+    "rating": 5,
+    "review_text": "SolarCore IPX7 20000mAh Power Bank: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-18T10:00:00"
+  },
+  {
+    "review_id": 204,
+    "product_id": 79,
+    "shopper_id": 8,
+    "rating": 5,
+    "review_text": "SolarCore IPX7 20000mAh Power Bank: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-11T12:00:00"
+  },
+  {
+    "review_id": 205,
+    "product_id": 79,
+    "shopper_id": 10,
+    "rating": 5,
+    "review_text": "SolarCore IPX7 20000mAh Power Bank: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-12-03T03:00:00"
+  },
+  {
+    "review_id": 206,
+    "product_id": 80,
+    "shopper_id": 4,
+    "rating": 4,
+    "review_text": "Beacon IP68 Rechargeable Headlamp: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-05T19:00:00"
+  },
+  {
+    "review_id": 207,
+    "product_id": 80,
+    "shopper_id": 21,
+    "rating": 4,
+    "review_text": "Beacon IP68 Rechargeable Headlamp: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-15T16:00:00"
+  },
+  {
+    "review_id": 208,
+    "product_id": 80,
+    "shopper_id": 9,
+    "rating": 3,
+    "review_text": "Beacon IP68 Rechargeable Headlamp: Decent everyday product for the price, though packaging could be improved.",
+    "created_at": "2026-12-02T11:00:00"
+  },
+  {
+    "review_id": 209,
+    "product_id": 81,
+    "shopper_id": 16,
+    "rating": 4,
+    "review_text": "Hydro USB-C-100W UV Water Purifier Cap: Exceeded expectations\u2014build quality feels solid and arrived two days early.",
+    "created_at": "2026-11-26T19:00:00"
+  },
+  {
+    "review_id": 210,
+    "product_id": 81,
+    "shopper_id": 20,
+    "rating": 5,
+    "review_text": "Hydro USB-C-100W UV Water Purifier Cap: Super lightweight and well-crafted\u2014easily my favorite purchase this season.",
+    "created_at": "2026-10-27T19:00:00"
+  },
+  {
+    "review_id": 211,
+    "product_id": 82,
+    "shopper_id": 16,
+    "rating": 2,
+    "review_text": "Volt LUMEN-800 Foldable Solar Panel: Slightly snugger fit than expected\u2014consider sizing up if you are between sizes.",
+    "created_at": "2026-11-10T13:00:00"
+  },
+  {
+    "review_id": 212,
+    "product_id": 82,
+    "shopper_id": 12,
+    "rating": 5,
+    "review_text": "Volt LUMEN-800 Foldable Solar Panel: Been using this daily for a month with zero signs of wear. Highly recommend!",
+    "created_at": "2026-11-01T14:00:00"
+  },
+  {
+    "review_id": 213,
+    "product_id": 82,
+    "shopper_id": 2,
+    "rating": 5,
+    "review_text": "Volt LUMEN-800 Foldable Solar Panel: Clean minimalist aesthetic and performs reliably under heavy use. Would buy again.",
+    "created_at": "2026-11-10T14:00:00"
+  }
+]

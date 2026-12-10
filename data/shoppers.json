@@ -1,0 +1,290 @@
+[
+  {
+    "shopper_id": 1,
+    "name": "Maya Lin",
+    "email": "maya.lin@example.com",
+    "tier": "Platinum",
+    "preferred_size": "US 9.5 Wide",
+    "persona_summary": "Ultramarathon trail runner who prioritizes waterproof GTX stability shoes for flat feet and rugged outdoor tech.",
+    "affinity_categories": [
+      "Footwear",
+      "Outdoor Tech"
+    ]
+  },
+  {
+    "shopper_id": 2,
+    "name": "Devon Patel",
+    "email": "devon.patel@example.com",
+    "tier": "Gold",
+    "preferred_size": "L / 16-inch",
+    "persona_summary": "Weekly international consultant obsessed with TSA carry-on backpacks, 16-inch laptop sleeves, and wrinkle-free travel gear.",
+    "affinity_categories": [
+      "Travel & Carry",
+      "Outdoor Tech"
+    ]
+  },
+  {
+    "shopper_id": 3,
+    "name": "Sofia Reyes",
+    "email": "sofia.reyes@example.com",
+    "tier": "Platinum",
+    "preferred_size": "S / Organic",
+    "persona_summary": "Coastal resort stylist seeking breathable organic linen, UPF sun wear, and sustainable eco-certified apparel.",
+    "affinity_categories": [
+      "Apparel",
+      "Travel & Carry"
+    ]
+  },
+  {
+    "shopper_id": 4,
+    "name": "Liam O'Connor",
+    "email": "liam.oconnor@example.com",
+    "tier": "Gold",
+    "preferred_size": "Standard",
+    "persona_summary": "Specialty coffee purist and minimalist home designer looking for manual espresso gear, precision scales, and ceramic drinkware.",
+    "affinity_categories": [
+      "Home & Coffee",
+      "Apparel"
+    ]
+  },
+  {
+    "shopper_id": 5,
+    "name": "Aisha Khan",
+    "email": "aisha.khan@example.com",
+    "tier": "Platinum",
+    "preferred_size": "S",
+    "persona_summary": "Regular TrendCart member shopping primarily across Footwear and Apparel.",
+    "affinity_categories": [
+      "Footwear",
+      "Apparel"
+    ]
+  },
+  {
+    "shopper_id": 6,
+    "name": "Marcus Chen",
+    "email": "marcus.chen@example.com",
+    "tier": "Silver",
+    "preferred_size": "L",
+    "persona_summary": "Regular TrendCart member shopping primarily across Travel & Carry and Outdoor Tech.",
+    "affinity_categories": [
+      "Travel & Carry",
+      "Outdoor Tech"
+    ]
+  },
+  {
+    "shopper_id": 7,
+    "name": "Elena Petrova",
+    "email": "elena.petrova@example.com",
+    "tier": "Gold",
+    "preferred_size": "L",
+    "persona_summary": "Regular TrendCart member shopping primarily across Apparel and Home & Coffee.",
+    "affinity_categories": [
+      "Apparel",
+      "Home & Coffee"
+    ]
+  },
+  {
+    "shopper_id": 8,
+    "name": "Noah Williams",
+    "email": "noah.williams@example.com",
+    "tier": "Platinum",
+    "preferred_size": "S",
+    "persona_summary": "Regular TrendCart member shopping primarily across Outdoor Tech and Footwear.",
+    "affinity_categories": [
+      "Outdoor Tech",
+      "Footwear"
+    ]
+  },
+  {
+    "shopper_id": 9,
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "tier": "Silver",
+    "preferred_size": "L",
+    "persona_summary": "Regular TrendCart member shopping primarily across Home & Coffee and Travel & Carry.",
+    "affinity_categories": [
+      "Home & Coffee",
+      "Travel & Carry"
+    ]
+  },
+  {
+    "shopper_id": 10,
+    "name": "Lucas Morales",
+    "email": "lucas.morales@example.com",
+    "tier": "Gold",
+    "preferred_size": "M",
+    "persona_summary": "Regular TrendCart member shopping primarily across Footwear and Apparel.",
+    "affinity_categories": [
+      "Footwear",
+      "Apparel"
+    ]
+  },
+  {
+    "shopper_id": 11,
+    "name": "Chloe Kim",
+    "email": "chloe.kim@example.com",
+    "tier": "Platinum",
+    "preferred_size": "M",
+    "persona_summary": "Regular TrendCart member shopping primarily across Travel & Carry and Outdoor Tech.",
+    "affinity_categories": [
+      "Travel & Carry",
+      "Outdoor Tech"
+    ]
+  },
+  {
+    "shopper_id": 12,
+    "name": "Ethan Brooks",
+    "email": "ethan.brooks@example.com",
+    "tier": "Silver",
+    "preferred_size": "S",
+    "persona_summary": "Regular TrendCart member shopping primarily across Apparel and Home & Coffee.",
+    "affinity_categories": [
+      "Apparel",
+      "Home & Coffee"
+    ]
+  },
+  {
+    "shopper_id": 13,
+    "name": "Zara Al-Mansoor",
+    "email": "zara.al-mansoor@example.com",
+    "tier": "Gold",
+    "preferred_size": "L",
+    "persona_summary": "Regular TrendCart member shopping primarily across Outdoor Tech and Footwear.",
+    "affinity_categories": [
+      "Outdoor Tech",
+      "Footwear"
+    ]
+  },
+  {
+    "shopper_id": 14,
+    "name": "Owen Takahashi",
+    "email": "owen.takahashi@example.com",
+    "tier": "Platinum",
+    "preferred_size": "US 8.5",
+    "persona_summary": "Regular TrendCart member shopping primarily across Home & Coffee and Travel & Carry.",
+    "affinity_categories": [
+      "Home & Coffee",
+      "Travel & Carry"
+    ]
+  },
+  {
+    "shopper_id": 15,
+    "name": "Hannah Silva",
+    "email": "hannah.silva@example.com",
+    "tier": "Silver",
+    "preferred_size": "US 10",
+    "persona_summary": "Regular TrendCart member shopping primarily across Footwear and Apparel.",
+    "affinity_categories": [
+      "Footwear",
+      "Apparel"
+    ]
+  },
+  {
+    "shopper_id": 16,
+    "name": "Daniel Okafor",
+    "email": "daniel.okafor@example.com",
+    "tier": "Gold",
+    "preferred_size": "US 8.5",
+    "persona_summary": "Regular TrendCart member shopping primarily across Travel & Carry and Outdoor Tech.",
+    "affinity_categories": [
+      "Travel & Carry",
+      "Outdoor Tech"
+    ]
+  },
+  {
+    "shopper_id": 17,
+    "name": "Mei-Ling Wu",
+    "email": "mei-ling.wu@example.com",
+    "tier": "Platinum",
+    "preferred_size": "M",
+    "persona_summary": "Regular TrendCart member shopping primarily across Apparel and Home & Coffee.",
+    "affinity_categories": [
+      "Apparel",
+      "Home & Coffee"
+    ]
+  },
+  {
+    "shopper_id": 18,
+    "name": "Caleb Foster",
+    "email": "caleb.foster@example.com",
+    "tier": "Silver",
+    "preferred_size": "M",
+    "persona_summary": "Regular TrendCart member shopping primarily across Outdoor Tech and Footwear.",
+    "affinity_categories": [
+      "Outdoor Tech",
+      "Footwear"
+    ]
+  },
+  {
+    "shopper_id": 19,
+    "name": "Isabella Rossi",
+    "email": "isabella.rossi@example.com",
+    "tier": "Gold",
+    "preferred_size": "M",
+    "persona_summary": "Regular TrendCart member shopping primarily across Home & Coffee and Travel & Carry.",
+    "affinity_categories": [
+      "Home & Coffee",
+      "Travel & Carry"
+    ]
+  },
+  {
+    "shopper_id": 20,
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@example.com",
+    "tier": "Platinum",
+    "preferred_size": "M",
+    "persona_summary": "Regular TrendCart member shopping primarily across Footwear and Apparel.",
+    "affinity_categories": [
+      "Footwear",
+      "Apparel"
+    ]
+  },
+  {
+    "shopper_id": 21,
+    "name": "Freya Lindqvist",
+    "email": "freya.lindqvist@example.com",
+    "tier": "Silver",
+    "preferred_size": "US 10",
+    "persona_summary": "Regular TrendCart member shopping primarily across Travel & Carry and Outdoor Tech.",
+    "affinity_categories": [
+      "Travel & Carry",
+      "Outdoor Tech"
+    ]
+  },
+  {
+    "shopper_id": 22,
+    "name": "Mateo Vargas",
+    "email": "mateo.vargas@example.com",
+    "tier": "Gold",
+    "preferred_size": "S",
+    "persona_summary": "Regular TrendCart member shopping primarily across Apparel and Home & Coffee.",
+    "affinity_categories": [
+      "Apparel",
+      "Home & Coffee"
+    ]
+  },
+  {
+    "shopper_id": 23,
+    "name": "Nadia Benali",
+    "email": "nadia.benali@example.com",
+    "tier": "Platinum",
+    "preferred_size": "M",
+    "persona_summary": "Regular TrendCart member shopping primarily across Outdoor Tech and Footwear.",
+    "affinity_categories": [
+      "Outdoor Tech",
+      "Footwear"
+    ]
+  },
+  {
+    "shopper_id": 24,
+    "name": "Samir Gupta",
+    "email": "samir.gupta@example.com",
+    "tier": "Silver",
+    "preferred_size": "L",
+    "persona_summary": "Regular TrendCart member shopping primarily across Home & Coffee and Travel & Carry.",
+    "affinity_categories": [
+      "Home & Coffee",
+      "Travel & Carry"
+    ]
+  }
+]

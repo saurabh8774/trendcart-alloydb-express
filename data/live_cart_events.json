@@ -1,0 +1,2216 @@
+[
+  {
+    "event_id": 1,
+    "product_id": 1,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:53:00"
+  },
+  {
+    "event_id": 2,
+    "product_id": 1,
+    "shopper_id": 20,
+    "qty": 2,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:32:00"
+  },
+  {
+    "event_id": 3,
+    "product_id": 1,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T15:54:00"
+  },
+  {
+    "event_id": 4,
+    "product_id": 1,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T06:42:00"
+  },
+  {
+    "event_id": 5,
+    "product_id": 1,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:12:00"
+  },
+  {
+    "event_id": 6,
+    "product_id": 1,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:03:00"
+  },
+  {
+    "event_id": 7,
+    "product_id": 1,
+    "shopper_id": 23,
+    "qty": 2,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:51:00"
+  },
+  {
+    "event_id": 8,
+    "product_id": 1,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:40:00"
+  },
+  {
+    "event_id": 9,
+    "product_id": 1,
+    "shopper_id": 17,
+    "qty": 2,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:56:00"
+  },
+  {
+    "event_id": 10,
+    "product_id": 1,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:49:00"
+  },
+  {
+    "event_id": 11,
+    "product_id": 1,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T16:12:00"
+  },
+  {
+    "event_id": 12,
+    "product_id": 1,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:07:00"
+  },
+  {
+    "event_id": 13,
+    "product_id": 1,
+    "shopper_id": 9,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:50:00"
+  },
+  {
+    "event_id": 14,
+    "product_id": 1,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T16:17:00"
+  },
+  {
+    "event_id": 15,
+    "product_id": 1,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:24:00"
+  },
+  {
+    "event_id": 16,
+    "product_id": 1,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:41:00"
+  },
+  {
+    "event_id": 17,
+    "product_id": 1,
+    "shopper_id": 18,
+    "qty": 2,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:17:00"
+  },
+  {
+    "event_id": 18,
+    "product_id": 1,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:10:00"
+  },
+  {
+    "event_id": 19,
+    "product_id": 1,
+    "shopper_id": 3,
+    "qty": 2,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:59:00"
+  },
+  {
+    "event_id": 20,
+    "product_id": 1,
+    "shopper_id": 1,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:10:00"
+  },
+  {
+    "event_id": 21,
+    "product_id": 1,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T09:39:00"
+  },
+  {
+    "event_id": 22,
+    "product_id": 1,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:51:00"
+  },
+  {
+    "event_id": 23,
+    "product_id": 1,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T07:43:00"
+  },
+  {
+    "event_id": 24,
+    "product_id": 1,
+    "shopper_id": 2,
+    "qty": 2,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:59:00"
+  },
+  {
+    "event_id": 25,
+    "product_id": 1,
+    "shopper_id": 20,
+    "qty": 2,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:14:00"
+  },
+  {
+    "event_id": 26,
+    "product_id": 1,
+    "shopper_id": 24,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:49:00"
+  },
+  {
+    "event_id": 27,
+    "product_id": 1,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:03:00"
+  },
+  {
+    "event_id": 28,
+    "product_id": 1,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:39:00"
+  },
+  {
+    "event_id": 29,
+    "product_id": 3,
+    "shopper_id": 7,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:00:00"
+  },
+  {
+    "event_id": 30,
+    "product_id": 3,
+    "shopper_id": 15,
+    "qty": 2,
+    "unit_price": 139.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:31:00"
+  },
+  {
+    "event_id": 31,
+    "product_id": 3,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:34:00"
+  },
+  {
+    "event_id": 32,
+    "product_id": 3,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:24:00"
+  },
+  {
+    "event_id": 33,
+    "product_id": 3,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:12:00"
+  },
+  {
+    "event_id": 34,
+    "product_id": 3,
+    "shopper_id": 4,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:48:00"
+  },
+  {
+    "event_id": 35,
+    "product_id": 3,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T10:39:00"
+  },
+  {
+    "event_id": 36,
+    "product_id": 3,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:27:00"
+  },
+  {
+    "event_id": 37,
+    "product_id": 3,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:41:00"
+  },
+  {
+    "event_id": 38,
+    "product_id": 3,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:45:00"
+  },
+  {
+    "event_id": 39,
+    "product_id": 3,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:23:00"
+  },
+  {
+    "event_id": 40,
+    "product_id": 3,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:41:00"
+  },
+  {
+    "event_id": 41,
+    "product_id": 3,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:20:00"
+  },
+  {
+    "event_id": 42,
+    "product_id": 3,
+    "shopper_id": 23,
+    "qty": 2,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:22:00"
+  },
+  {
+    "event_id": 43,
+    "product_id": 3,
+    "shopper_id": 1,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:21:00"
+  },
+  {
+    "event_id": 44,
+    "product_id": 3,
+    "shopper_id": 24,
+    "qty": 2,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:21:00"
+  },
+  {
+    "event_id": 45,
+    "product_id": 3,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:55:00"
+  },
+  {
+    "event_id": 46,
+    "product_id": 3,
+    "shopper_id": 21,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:09:00"
+  },
+  {
+    "event_id": 47,
+    "product_id": 3,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:53:00"
+  },
+  {
+    "event_id": 48,
+    "product_id": 3,
+    "shopper_id": 19,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:47:00"
+  },
+  {
+    "event_id": 49,
+    "product_id": 3,
+    "shopper_id": 1,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:19:00"
+  },
+  {
+    "event_id": 50,
+    "product_id": 3,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:06:00"
+  },
+  {
+    "event_id": 51,
+    "product_id": 3,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:09:00"
+  },
+  {
+    "event_id": 52,
+    "product_id": 3,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:39:00"
+  },
+  {
+    "event_id": 53,
+    "product_id": 3,
+    "shopper_id": 21,
+    "qty": 2,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:44:00"
+  },
+  {
+    "event_id": 54,
+    "product_id": 3,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T06:16:00"
+  },
+  {
+    "event_id": 55,
+    "product_id": 3,
+    "shopper_id": 19,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:46:00"
+  },
+  {
+    "event_id": 56,
+    "product_id": 3,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:45:00"
+  },
+  {
+    "event_id": 57,
+    "product_id": 3,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:59:00"
+  },
+  {
+    "event_id": 58,
+    "product_id": 3,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:06:00"
+  },
+  {
+    "event_id": 59,
+    "product_id": 3,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:48:00"
+  },
+  {
+    "event_id": 60,
+    "product_id": 3,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:24:00"
+  },
+  {
+    "event_id": 61,
+    "product_id": 3,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:47:00"
+  },
+  {
+    "event_id": 62,
+    "product_id": 3,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 139.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:15:00"
+  },
+  {
+    "event_id": 63,
+    "product_id": 8,
+    "shopper_id": 9,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:39:00"
+  },
+  {
+    "event_id": 64,
+    "product_id": 8,
+    "shopper_id": 24,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:49:00"
+  },
+  {
+    "event_id": 65,
+    "product_id": 8,
+    "shopper_id": 6,
+    "qty": 2,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:47:00"
+  },
+  {
+    "event_id": 66,
+    "product_id": 8,
+    "shopper_id": 9,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:51:00"
+  },
+  {
+    "event_id": 67,
+    "product_id": 8,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:20:00"
+  },
+  {
+    "event_id": 68,
+    "product_id": 8,
+    "shopper_id": 10,
+    "qty": 2,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:18:00"
+  },
+  {
+    "event_id": 69,
+    "product_id": 8,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:02:00"
+  },
+  {
+    "event_id": 70,
+    "product_id": 8,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:50:00"
+  },
+  {
+    "event_id": 71,
+    "product_id": 8,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:01:00"
+  },
+  {
+    "event_id": 72,
+    "product_id": 8,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:58:00"
+  },
+  {
+    "event_id": 73,
+    "product_id": 8,
+    "shopper_id": 24,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:45:00"
+  },
+  {
+    "event_id": 74,
+    "product_id": 8,
+    "shopper_id": 20,
+    "qty": 2,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:26:00"
+  },
+  {
+    "event_id": 75,
+    "product_id": 8,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:09:00"
+  },
+  {
+    "event_id": 76,
+    "product_id": 8,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:10:00"
+  },
+  {
+    "event_id": 77,
+    "product_id": 8,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:37:00"
+  },
+  {
+    "event_id": 78,
+    "product_id": 8,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:34:00"
+  },
+  {
+    "event_id": 79,
+    "product_id": 8,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:47:00"
+  },
+  {
+    "event_id": 80,
+    "product_id": 8,
+    "shopper_id": 1,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:56:00"
+  },
+  {
+    "event_id": 81,
+    "product_id": 8,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:36:00"
+  },
+  {
+    "event_id": 82,
+    "product_id": 8,
+    "shopper_id": 7,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:36:00"
+  },
+  {
+    "event_id": 83,
+    "product_id": 8,
+    "shopper_id": 7,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:22:00"
+  },
+  {
+    "event_id": 84,
+    "product_id": 8,
+    "shopper_id": 6,
+    "qty": 2,
+    "unit_price": 79.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:42:00"
+  },
+  {
+    "event_id": 85,
+    "product_id": 2,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T07:29:00"
+  },
+  {
+    "event_id": 86,
+    "product_id": 2,
+    "shopper_id": 23,
+    "qty": 2,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:55:00"
+  },
+  {
+    "event_id": 87,
+    "product_id": 2,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:07:00"
+  },
+  {
+    "event_id": 88,
+    "product_id": 2,
+    "shopper_id": 12,
+    "qty": 2,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:58:00"
+  },
+  {
+    "event_id": 89,
+    "product_id": 2,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:25:00"
+  },
+  {
+    "event_id": 90,
+    "product_id": 2,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:09:00"
+  },
+  {
+    "event_id": 91,
+    "product_id": 2,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:24:00"
+  },
+  {
+    "event_id": 92,
+    "product_id": 2,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T11:16:00"
+  },
+  {
+    "event_id": 93,
+    "product_id": 2,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:58:00"
+  },
+  {
+    "event_id": 94,
+    "product_id": 2,
+    "shopper_id": 5,
+    "qty": 2,
+    "unit_price": 149.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T07:15:00"
+  },
+  {
+    "event_id": 95,
+    "product_id": 2,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:40:00"
+  },
+  {
+    "event_id": 96,
+    "product_id": 2,
+    "shopper_id": 21,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:24:00"
+  },
+  {
+    "event_id": 97,
+    "product_id": 2,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:12:00"
+  },
+  {
+    "event_id": 98,
+    "product_id": 2,
+    "shopper_id": 17,
+    "qty": 2,
+    "unit_price": 149.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:07:00"
+  },
+  {
+    "event_id": 99,
+    "product_id": 4,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:30:00"
+  },
+  {
+    "event_id": 100,
+    "product_id": 4,
+    "shopper_id": 10,
+    "qty": 2,
+    "unit_price": 134.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:51:00"
+  },
+  {
+    "event_id": 101,
+    "product_id": 4,
+    "shopper_id": 9,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:24:00"
+  },
+  {
+    "event_id": 102,
+    "product_id": 4,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:06:00"
+  },
+  {
+    "event_id": 103,
+    "product_id": 4,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:54:00"
+  },
+  {
+    "event_id": 104,
+    "product_id": 4,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T16:19:00"
+  },
+  {
+    "event_id": 105,
+    "product_id": 4,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:29:00"
+  },
+  {
+    "event_id": 106,
+    "product_id": 4,
+    "shopper_id": 9,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:50:00"
+  },
+  {
+    "event_id": 107,
+    "product_id": 4,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:06:00"
+  },
+  {
+    "event_id": 108,
+    "product_id": 4,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:18:00"
+  },
+  {
+    "event_id": 109,
+    "product_id": 4,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:10:00"
+  },
+  {
+    "event_id": 110,
+    "product_id": 4,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:01:00"
+  },
+  {
+    "event_id": 111,
+    "product_id": 4,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:28:00"
+  },
+  {
+    "event_id": 112,
+    "product_id": 4,
+    "shopper_id": 24,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T11:26:00"
+  },
+  {
+    "event_id": 113,
+    "product_id": 4,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:48:00"
+  },
+  {
+    "event_id": 114,
+    "product_id": 4,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 134.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:48:00"
+  },
+  {
+    "event_id": 115,
+    "product_id": 5,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:40:00"
+  },
+  {
+    "event_id": 116,
+    "product_id": 5,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:33:00"
+  },
+  {
+    "event_id": 117,
+    "product_id": 5,
+    "shopper_id": 11,
+    "qty": 2,
+    "unit_price": 88.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T08:43:00"
+  },
+  {
+    "event_id": 118,
+    "product_id": 5,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:14:00"
+  },
+  {
+    "event_id": 119,
+    "product_id": 5,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:30:00"
+  },
+  {
+    "event_id": 120,
+    "product_id": 5,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:42:00"
+  },
+  {
+    "event_id": 121,
+    "product_id": 5,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:57:00"
+  },
+  {
+    "event_id": 122,
+    "product_id": 5,
+    "shopper_id": 21,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T16:11:00"
+  },
+  {
+    "event_id": 123,
+    "product_id": 5,
+    "shopper_id": 4,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:08:00"
+  },
+  {
+    "event_id": 124,
+    "product_id": 5,
+    "shopper_id": 13,
+    "qty": 2,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:14:00"
+  },
+  {
+    "event_id": 125,
+    "product_id": 5,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:43:00"
+  },
+  {
+    "event_id": 126,
+    "product_id": 5,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 88.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:15:00"
+  },
+  {
+    "event_id": 127,
+    "product_id": 6,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:46:00"
+  },
+  {
+    "event_id": 128,
+    "product_id": 6,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:39:00"
+  },
+  {
+    "event_id": 129,
+    "product_id": 6,
+    "shopper_id": 12,
+    "qty": 2,
+    "unit_price": 189.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T15:31:00"
+  },
+  {
+    "event_id": 130,
+    "product_id": 6,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:41:00"
+  },
+  {
+    "event_id": 131,
+    "product_id": 6,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:20:00"
+  },
+  {
+    "event_id": 132,
+    "product_id": 6,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:47:00"
+  },
+  {
+    "event_id": 133,
+    "product_id": 6,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:35:00"
+  },
+  {
+    "event_id": 134,
+    "product_id": 6,
+    "shopper_id": 19,
+    "qty": 1,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:06:00"
+  },
+  {
+    "event_id": 135,
+    "product_id": 6,
+    "shopper_id": 16,
+    "qty": 2,
+    "unit_price": 189.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:05:00"
+  },
+  {
+    "event_id": 136,
+    "product_id": 7,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:17:00"
+  },
+  {
+    "event_id": 137,
+    "product_id": 7,
+    "shopper_id": 19,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:06:00"
+  },
+  {
+    "event_id": 138,
+    "product_id": 7,
+    "shopper_id": 20,
+    "qty": 2,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:27:00"
+  },
+  {
+    "event_id": 139,
+    "product_id": 7,
+    "shopper_id": 19,
+    "qty": 2,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:52:00"
+  },
+  {
+    "event_id": 140,
+    "product_id": 7,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:11:00"
+  },
+  {
+    "event_id": 141,
+    "product_id": 7,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:29:00"
+  },
+  {
+    "event_id": 142,
+    "product_id": 7,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:46:00"
+  },
+  {
+    "event_id": 143,
+    "product_id": 7,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:21:00"
+  },
+  {
+    "event_id": 144,
+    "product_id": 7,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:00:00"
+  },
+  {
+    "event_id": 145,
+    "product_id": 7,
+    "shopper_id": 23,
+    "qty": 2,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:03:00"
+  },
+  {
+    "event_id": 146,
+    "product_id": 7,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:32:00"
+  },
+  {
+    "event_id": 147,
+    "product_id": 9,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 112.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T08:57:00"
+  },
+  {
+    "event_id": 148,
+    "product_id": 9,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 112.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:02:00"
+  },
+  {
+    "event_id": 149,
+    "product_id": 9,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 112.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:30:00"
+  },
+  {
+    "event_id": 150,
+    "product_id": 9,
+    "shopper_id": 18,
+    "qty": 2,
+    "unit_price": 112.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:45:00"
+  },
+  {
+    "event_id": 151,
+    "product_id": 9,
+    "shopper_id": 10,
+    "qty": 2,
+    "unit_price": 112.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:04:00"
+  },
+  {
+    "event_id": 152,
+    "product_id": 9,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 112.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:20:00"
+  },
+  {
+    "event_id": 153,
+    "product_id": 9,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 112.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:40:00"
+  },
+  {
+    "event_id": 154,
+    "product_id": 9,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 112.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:28:00"
+  },
+  {
+    "event_id": 155,
+    "product_id": 9,
+    "shopper_id": 10,
+    "qty": 2,
+    "unit_price": 112.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:29:00"
+  },
+  {
+    "event_id": 156,
+    "product_id": 9,
+    "shopper_id": 12,
+    "qty": 2,
+    "unit_price": 112.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T07:20:00"
+  },
+  {
+    "event_id": 157,
+    "product_id": 84,
+    "shopper_id": 24,
+    "qty": 1,
+    "unit_price": 154.21,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:22:00"
+  },
+  {
+    "event_id": 158,
+    "product_id": 26,
+    "shopper_id": 9,
+    "qty": 1,
+    "unit_price": 77.21,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T15:11:00"
+  },
+  {
+    "event_id": 159,
+    "product_id": 90,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 279.89,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:38:00"
+  },
+  {
+    "event_id": 160,
+    "product_id": 95,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 278.04,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T16:00:00"
+  },
+  {
+    "event_id": 161,
+    "product_id": 86,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 279.86,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:03:00"
+  },
+  {
+    "event_id": 162,
+    "product_id": 7,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 118.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:42:00"
+  },
+  {
+    "event_id": 163,
+    "product_id": 61,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 61.73,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T07:42:00"
+  },
+  {
+    "event_id": 164,
+    "product_id": 1,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:23:00"
+  },
+  {
+    "event_id": 165,
+    "product_id": 120,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 30.24,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:07:00"
+  },
+  {
+    "event_id": 166,
+    "product_id": 97,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 56.82,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:54:00"
+  },
+  {
+    "event_id": 167,
+    "product_id": 8,
+    "shopper_id": 21,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:31:00"
+  },
+  {
+    "event_id": 168,
+    "product_id": 69,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 106.75,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:38:00"
+  },
+  {
+    "event_id": 169,
+    "product_id": 108,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 64.6,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T09:00:00"
+  },
+  {
+    "event_id": 170,
+    "product_id": 51,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 177.84,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:27:00"
+  },
+  {
+    "event_id": 171,
+    "product_id": 112,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 64.06,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:56:00"
+  },
+  {
+    "event_id": 172,
+    "product_id": 73,
+    "shopper_id": 4,
+    "qty": 1,
+    "unit_price": 251.73,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T16:17:00"
+  },
+  {
+    "event_id": 173,
+    "product_id": 43,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 191.19,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T10:51:00"
+  },
+  {
+    "event_id": 174,
+    "product_id": 70,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 52.99,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:56:00"
+  },
+  {
+    "event_id": 175,
+    "product_id": 18,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 69.11,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:36:00"
+  },
+  {
+    "event_id": 176,
+    "product_id": 104,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 134.32,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:55:00"
+  },
+  {
+    "event_id": 177,
+    "product_id": 59,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 124.82,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:23:00"
+  },
+  {
+    "event_id": 178,
+    "product_id": 95,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 278.04,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:45:00"
+  },
+  {
+    "event_id": 179,
+    "product_id": 97,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 56.82,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:17:00"
+  },
+  {
+    "event_id": 180,
+    "product_id": 82,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 155.64,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:55:00"
+  },
+  {
+    "event_id": 181,
+    "product_id": 12,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 329.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:50:00"
+  },
+  {
+    "event_id": 182,
+    "product_id": 18,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 69.11,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:08:00"
+  },
+  {
+    "event_id": 183,
+    "product_id": 1,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:27:00"
+  },
+  {
+    "event_id": 184,
+    "product_id": 97,
+    "shopper_id": 11,
+    "qty": 1,
+    "unit_price": 56.82,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:33:00"
+  },
+  {
+    "event_id": 185,
+    "product_id": 93,
+    "shopper_id": 1,
+    "qty": 1,
+    "unit_price": 189.59,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:46:00"
+  },
+  {
+    "event_id": 186,
+    "product_id": 47,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 66.25,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:01:00"
+  },
+  {
+    "event_id": 187,
+    "product_id": 60,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 268.2,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:14:00"
+  },
+  {
+    "event_id": 188,
+    "product_id": 65,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 173.06,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:18:00"
+  },
+  {
+    "event_id": 189,
+    "product_id": 118,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 255.31,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:02:00"
+  },
+  {
+    "event_id": 190,
+    "product_id": 29,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 167.5,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:16:00"
+  },
+  {
+    "event_id": 191,
+    "product_id": 96,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 288.8,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T16:20:00"
+  },
+  {
+    "event_id": 192,
+    "product_id": 71,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 100.19,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:02:00"
+  },
+  {
+    "event_id": 193,
+    "product_id": 106,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 58.73,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T09:43:00"
+  },
+  {
+    "event_id": 194,
+    "product_id": 77,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 70.36,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:23:00"
+  },
+  {
+    "event_id": 195,
+    "product_id": 91,
+    "shopper_id": 3,
+    "qty": 1,
+    "unit_price": 148.98,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T12:10:00"
+  },
+  {
+    "event_id": 196,
+    "product_id": 15,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 169.89,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T07:03:00"
+  },
+  {
+    "event_id": 197,
+    "product_id": 26,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 77.21,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:46:00"
+  },
+  {
+    "event_id": 198,
+    "product_id": 42,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 64.15,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T14:52:00"
+  },
+  {
+    "event_id": 199,
+    "product_id": 27,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 160.87,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:57:00"
+  },
+  {
+    "event_id": 200,
+    "product_id": 66,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 268.15,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:36:00"
+  },
+  {
+    "event_id": 201,
+    "product_id": 66,
+    "shopper_id": 15,
+    "qty": 1,
+    "unit_price": 268.15,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:05:00"
+  },
+  {
+    "event_id": 202,
+    "product_id": 72,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 61.95,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:53:00"
+  },
+  {
+    "event_id": 203,
+    "product_id": 93,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 189.59,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:22:00"
+  },
+  {
+    "event_id": 204,
+    "product_id": 1,
+    "shopper_id": 19,
+    "qty": 1,
+    "unit_price": 145.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:43:00"
+  },
+  {
+    "event_id": 205,
+    "product_id": 55,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 217.68,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:52:00"
+  },
+  {
+    "event_id": 206,
+    "product_id": 8,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T07:10:00"
+  },
+  {
+    "event_id": 207,
+    "product_id": 53,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 129.74,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T09:04:00"
+  },
+  {
+    "event_id": 208,
+    "product_id": 94,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 53.86,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T13:10:00"
+  },
+  {
+    "event_id": 209,
+    "product_id": 49,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 159.73,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:39:00"
+  },
+  {
+    "event_id": 210,
+    "product_id": 88,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 263.81,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:12:00"
+  },
+  {
+    "event_id": 211,
+    "product_id": 45,
+    "shopper_id": 6,
+    "qty": 1,
+    "unit_price": 80.28,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T08:01:00"
+  },
+  {
+    "event_id": 212,
+    "product_id": 51,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 177.84,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T15:01:00"
+  },
+  {
+    "event_id": 213,
+    "product_id": 29,
+    "shopper_id": 1,
+    "qty": 1,
+    "unit_price": 167.5,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T06:03:00"
+  },
+  {
+    "event_id": 214,
+    "product_id": 60,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 268.2,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:17:00"
+  },
+  {
+    "event_id": 215,
+    "product_id": 106,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 58.73,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:55:00"
+  },
+  {
+    "event_id": 216,
+    "product_id": 20,
+    "shopper_id": 7,
+    "qty": 1,
+    "unit_price": 108.12,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T10:42:00"
+  },
+  {
+    "event_id": 217,
+    "product_id": 93,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 189.59,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T07:55:00"
+  },
+  {
+    "event_id": 218,
+    "product_id": 54,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 194.77,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:16:00"
+  },
+  {
+    "event_id": 219,
+    "product_id": 13,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 164.11,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T16:08:00"
+  },
+  {
+    "event_id": 220,
+    "product_id": 87,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 144.67,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T06:49:00"
+  },
+  {
+    "event_id": 221,
+    "product_id": 52,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 57.54,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:29:00"
+  },
+  {
+    "event_id": 222,
+    "product_id": 97,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 56.82,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:57:00"
+  },
+  {
+    "event_id": 223,
+    "product_id": 38,
+    "shopper_id": 24,
+    "qty": 1,
+    "unit_price": 207.4,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:59:00"
+  },
+  {
+    "event_id": 224,
+    "product_id": 74,
+    "shopper_id": 22,
+    "qty": 1,
+    "unit_price": 104.41,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T16:12:00"
+  },
+  {
+    "event_id": 225,
+    "product_id": 31,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 108.09,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T11:09:00"
+  },
+  {
+    "event_id": 226,
+    "product_id": 67,
+    "shopper_id": 14,
+    "qty": 1,
+    "unit_price": 142.56,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:46:00"
+  },
+  {
+    "event_id": 227,
+    "product_id": 8,
+    "shopper_id": 19,
+    "qty": 1,
+    "unit_price": 79.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T15:30:00"
+  },
+  {
+    "event_id": 228,
+    "product_id": 117,
+    "shopper_id": 21,
+    "qty": 1,
+    "unit_price": 28.82,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T08:59:00"
+  },
+  {
+    "event_id": 229,
+    "product_id": 72,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 61.95,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:27:00"
+  },
+  {
+    "event_id": 230,
+    "product_id": 121,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 154.58,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:30:00"
+  },
+  {
+    "event_id": 231,
+    "product_id": 54,
+    "shopper_id": 5,
+    "qty": 1,
+    "unit_price": 194.77,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T12:58:00"
+  },
+  {
+    "event_id": 232,
+    "product_id": 24,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 196.36,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:10:00"
+  },
+  {
+    "event_id": 233,
+    "product_id": 29,
+    "shopper_id": 23,
+    "qty": 1,
+    "unit_price": 167.5,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:07:00"
+  },
+  {
+    "event_id": 234,
+    "product_id": 60,
+    "shopper_id": 18,
+    "qty": 1,
+    "unit_price": 268.2,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T06:59:00"
+  },
+  {
+    "event_id": 235,
+    "product_id": 54,
+    "shopper_id": 17,
+    "qty": 1,
+    "unit_price": 194.77,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T15:30:00"
+  },
+  {
+    "event_id": 236,
+    "product_id": 32,
+    "shopper_id": 7,
+    "qty": 1,
+    "unit_price": 122.38,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T10:21:00"
+  },
+  {
+    "event_id": 237,
+    "product_id": 11,
+    "shopper_id": 12,
+    "qty": 1,
+    "unit_price": 215.0,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T13:40:00"
+  },
+  {
+    "event_id": 238,
+    "product_id": 93,
+    "shopper_id": 2,
+    "qty": 1,
+    "unit_price": 189.59,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:15:00"
+  },
+  {
+    "event_id": 239,
+    "product_id": 87,
+    "shopper_id": 20,
+    "qty": 1,
+    "unit_price": 144.67,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T16:19:00"
+  },
+  {
+    "event_id": 240,
+    "product_id": 10,
+    "shopper_id": 19,
+    "qty": 1,
+    "unit_price": 68.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T09:12:00"
+  },
+  {
+    "event_id": 241,
+    "product_id": 72,
+    "shopper_id": 16,
+    "qty": 1,
+    "unit_price": 61.95,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T09:42:00"
+  },
+  {
+    "event_id": 242,
+    "product_id": 117,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 28.82,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T11:40:00"
+  },
+  {
+    "event_id": 243,
+    "product_id": 2,
+    "shopper_id": 7,
+    "qty": 1,
+    "unit_price": 149.0,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T09:36:00"
+  },
+  {
+    "event_id": 244,
+    "product_id": 16,
+    "shopper_id": 8,
+    "qty": 1,
+    "unit_price": 130.4,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T14:10:00"
+  },
+  {
+    "event_id": 245,
+    "product_id": 91,
+    "shopper_id": 13,
+    "qty": 1,
+    "unit_price": 148.98,
+    "event_type": "add_to_cart",
+    "event_ts": "2026-12-09T09:29:00"
+  },
+  {
+    "event_id": 246,
+    "product_id": 71,
+    "shopper_id": 10,
+    "qty": 1,
+    "unit_price": 100.19,
+    "event_type": "checkout",
+    "event_ts": "2026-12-09T11:29:00"
+  }
+]
